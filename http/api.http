@@ -1,0 +1,26 @@
+@BASE_URL = http://localhost:3001
+
+### add new user
+POST {{BASE_URL}}/users
+Content-Type: application/json
+
+{
+    "name": "Momo",
+    "email": "momo@gmail.com",
+    "role": "user"
+  }
+
+### Deleteuser
+DELETE {{BASE_URL}}/users/email/momo@gmail.com
+Authorization: admin
+
+### GET all user
+GET {{BASE_URL}}/users
+
+### CheckRole
+GET {{BASE_URL}}/me
+
+# ### Admin
+# GET {{BASE_URL}}/admin
+# Authorization: admin
+# x-user-role: admin
